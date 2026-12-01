@@ -8,7 +8,7 @@
   "capabilities": ["desktop-widget", "process-list"],
   "component": "./ProcessListDesktop.qml",
   "icon": "list_alt",
-  "requires_dms": ">=0.1.18",
+  "requires_dms": ">=2.0.0",
   "requires": ["dgop"],
   "permissions": ["settings_read", "settings_write", "process"]
 }
