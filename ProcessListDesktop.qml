@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 DesktopPluginComponent {
     id: root
@@ -652,7 +653,7 @@ DesktopPluginComponent {
                         visible: root.processes.length === 0
                     }
 
-                    DankListView {
+                    DListView {
                         id: listView
                         anchors.fill: parent
                         visible: root.processes.length > 0
